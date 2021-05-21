@@ -1,4 +1,5 @@
 Welcome to the - wiki!
-{code:sql}
+<br/>
+
 `select * from jwryu where jwryu = 1;`
-{code}
+<br/>
