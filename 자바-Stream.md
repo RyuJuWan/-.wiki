@@ -38,16 +38,16 @@ forEach요소마다 각각 작업을 할 수 있습니다.
 
 filter
 filter는 요소를 틀정 기준으로 걸러낼 수 있습니다.(요소의 길이가 5 이상인 값만 뽑아 냅니다.)
-list.stream().filter(t->t.lenfth()>5);
+`list.stream().filter(t->t.lenfth()>5);`
 
-System.out.println(list.stream().filter(t->t.length()>5).collect(Collectors.joining(" "))); // Banana Strawberry
-System.out.println(list.stream().filter(t->t.length()>5).collect(Collectors.toList())); //[Banana, Strawberry]
+`System.out.println(list.stream().filter(t->t.length()>5).collect(Collectors.joining(" "))); // Banana Strawberry`
+`System.out.println(list.stream().filter(t->t.length()>5).collect(Collectors.toList())); //[Banana, Strawberry]`
 
 sorted
 리스트의 요소를 정렬합니다. 
-list.stream().sorted()
+`list.stream().sorted()`
 
-System.out.println(list.stream().sorted().collect(Collectors.toList())); //[Apple, Banana, Grape, Melon, Strawberry]
+`System.out.println(list.stream().sorted().collect(Collectors.toList())); //[Apple, Banana, Grape, Melon, Strawberry]`
 
 
 출처 : https://dpdpwl.tistory.com/81
